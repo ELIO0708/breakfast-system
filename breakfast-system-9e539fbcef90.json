@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "breakfast-system",
+  "private_key_id": "9e539fbcef905672d24eac1280d33f8b4fda61a3",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCYZW1Lf9HQODxj\n0/Dtylq/wzihqYfkTDZxfEB/RSIgDtXZ7PgFlfDVkFNRzkHjFe2H211dyxbMZ0Kd\nmR7BtJoBJg6vX5HHMdeUVpVxf7qxLBvQ6Y7XprcrInu8n6EmV0G0boejrK96Kfs/\nfIK3efuCjc+XbtHrYCodzGO95qsVRhHqkweFuIrs9WAbeNsaWOUVRPV8caWL3dks\nn5KFbncnwppQk0E1bWMbnz3lShH2uux/FTKSvJUsiYB+AxyzTh3dkRMNmuFezS1a\nNkZxj1+dZb8lHkCyu4h0YL53eNIy6dFfdX+ZXC9LyJx0f/HmkibZbsPPsmIX76L4\nUe8GY5qpAgMBAAECggEAPn5hWnOZG7Tj9uADzc+MdVTeFVVLF7C1JsaYQFieTN0o\njwxhDRFWyI09za8yT6g/VtX7LKpKuBmkNLKE7VRdTxlHLl2Xj0L+L6Nt9zQ039DB\nu2L7o62HMZYbfddMI0fm9tHYp6L59rPeh0NM62aHYBs9RNE6Hja6LqwRPt+nyrnm\nQdOBTYps1Yv45lzMsKM2KglS27kHaGF6P1pTYSNU0ILZNtTpW8rNyLLqrEkqsKSX\n9TEvA48mYxXzxwelCUAuG6AnwEGDE6E8kWdvnTWJOUpjXW/RYa/85BKQ5TBFe7vh\ngjGRmv4oH86mM1Gjdt6TnnzFOCuzIW0GE4ymj/Yv7QKBgQDFx/oK8ORt5iXdJ3ML\nirwnXVw06MWUnO46qVZznBpwddn+UMkuZ94OzBdpwr1nGS2FzVGBDnrL1Do7DSaU\niRAHAr0lfi/MHJ64igT7viRFmDHHxoFCRm1e3lL+vOFlk4lr7IXUgyFwFsb1W7Lv\nymoJRje4Jk3Aa0ZcU+XdjKpzawKBgQDFQWpFn4JjzUwGkxL+YnPSMi82x4Lshc2i\nrVhazcrjBe1ukyE9f9uwwGvNBHWutMBnqJSWY+Wi9GIRCAJlPFbOA7f58Idyciip\nsXQVwtROvI4ZwjOTcitoWYE35XvNoYt/SomYFmTIPNaxOQ5TxJjf7MVU+wwRwFIQ\ngMBeXDJDOwKBgDWA6KqHCjSUuw99uYiYyleX0PbbNYADiArEfoed5iUgLI24ywPL\nw22bVoYc0WIPlJoKtg7EnQGA8xPAdfxeq8BJxGNdJI8B+woPBFQZ1vQgvO6/S35j\nUPkGCcuxywPQiq9wd6/KnYQWFVKQsPJffpntresaKZRxMMKPS7LId9/rAoGAc2sK\nTsC9n74BTRuDkpty37wDik8FGXZVU2mQeFlP7LSMMBYg7gZBOtPsf+KrJVWX+09V\n2gWL2WSbeRGxrSC4PgVJAhMufdW0W058+Tqt1YBYuVO7r/uu0HkGtfkuDq0Gna20\nguwfflay3LHg4zz2ope9AzN95Wkd25Aqf0v9EP8CgYA6y1hJUCROxIagTlRWCMty\n1DT/6hjlRDXrxQY36y2CKPoHDH1mqi81JTMVRyZ3wwC7r2sdq4LXZcOT9HqytH5t\nGmPBY1gN6PMsQ/ykw81skpYhU2oztpsqVDpjDwaVheeAj5N4f9km6IR3ZhhT2K0r\nmQvOdfIUOxFeY6rUAPO3kA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "auto-breakfast@breakfast-system.iam.gserviceaccount.com",
+  "client_id": "111489168069367524822",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/auto-breakfast%40breakfast-system.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
